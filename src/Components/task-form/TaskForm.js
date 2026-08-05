@@ -89,7 +89,6 @@ const TaskForm = () => {
           display: "flex",
           justifyContent: "center",
           flexDirection: "column",
-          justifyContent: "center",
           alignItems: "center",
           width: "320px",
           backgroundColor: "#1B2635",

@@ -1,18 +1,8 @@
 import { Box, Typography } from "@mui/material";
-import { useSelector } from "react-redux";
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 
 const MainHeader = () => {
-  const [currentTime, setCurrentTime] = useState(new Date());
-  const [time, setTime] = useState(new Date());
-  useEffect(() => {
-    const updateTime = () => {
-      const now = new Date();
-      const hours = now.getHours().toString().padStart(2, "0");
-      const minutes = now.getMinutes().toString().padStart(2, "0");
-      setTime(`${hours}:${minutes}`);
-    };
-  });
+  const [currentTime] = useState(new Date());
   const options = { year: "numeric", month: "short", day: "numeric" };
   const formattedDate = currentTime.toLocaleDateString("en-US", options);
   const now = new Date();

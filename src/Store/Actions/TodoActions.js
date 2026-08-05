@@ -33,12 +33,6 @@ const closeTaskDrawerAction = () => {
   };
 };
 
-const createTaskAction = (data) => {
-  return {
-    type: CREATE_TASK,
-    payload: data,
-  };
-};
 const updateTaskAction = (data) => {
   return {
     type: UPDATE_TASK,

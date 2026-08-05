@@ -12,6 +12,8 @@
     "@mui/material": "^7.3.2",
     "@mui/x-date-pickers": "^8.10.0",
     "@redux-devtools/extension": "^3.3.0",
+    "baseline-browser-mapping": "^2.11.12",
+    "caniuse-lite": "^1.0.30001806",
     "dayjs": "^1.11.18",
     "formik": "^2.4.6",
     "mui-color-input": "^7.0.0",

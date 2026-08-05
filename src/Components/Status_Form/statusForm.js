@@ -1,5 +1,4 @@
-import { Box, Button, Checkbox, colors, Stack } from "@mui/material";
-import DraggableComponent from "../task-form/DragableComponent";
+import { Box, Button } from "@mui/material";
 
 import CheckBoxes from "./CheckBoxes";
 import { useFormik } from "formik";
@@ -28,8 +27,6 @@ const StatusForm = (props) => {
   });
   const {
     values,
-    errors,
-    touched,
     handleChange,
     handleBlur,
     handleSubmit,

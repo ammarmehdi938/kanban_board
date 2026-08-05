@@ -1,8 +1,5 @@
-import { Box, Divider, Stack, Typography } from "@mui/material";
-import { Avatar } from "@mui/material";
+import { Box, Divider, Stack, Typography, Avatar } from "@mui/material";
 import CalendarTodayOutlinedIcon from "@mui/icons-material/CalendarTodayOutlined";
-import OpenWithIcon from "@mui/icons-material/OpenWith";
-import { HorizontalRule } from "@mui/icons-material";
 // import { HorizontalRule } from "@mui/icons-material";
 const TaskCard = (props) => {
   const { item, color } = props;
@@ -60,7 +57,6 @@ const TaskCard = (props) => {
             fontSize: "12px",
             backgroundColor: `${color}`,
             display: "inline",
-            padding: "2px 2px",
             borderRadius: "20px",
             textTransform: "uppercase",
             padding: "4px",

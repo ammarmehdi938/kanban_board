@@ -41,7 +41,6 @@ const counterReducer = (state = initialState, action) => {
       };
 
     case OPEN_TASK_DRAWER: {
-      const { id = null } = action.payload || {};
       return {
         ...state,
         taskDrawer: { open: true, ...action.payload },
